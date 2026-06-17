@@ -1,0 +1,20 @@
+# Dependencies and local caches
+node_modules/
+.npm-cache-*/
+
+# Cloudflare local state and generated deploy folders
+.wrangler/
+.wrangler-config/
+.deploy-pages*/
+
+# Generated/static deployment snapshots and backups
+dist-pages/
+dist-pages-2027/
+dist-pages-2027-backup-*/
+
+# Large local media not published to Cloudflare Pages
+assets/videos-*/
+
+# Logs and local artifacts
+*.log
+NUL
